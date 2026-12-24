@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="MPSProject">
-    <projectModules />
-  </component>
-  <component name="ProjectModuleManager">
-    <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Awir_partner.iml" filepath="$PROJECT_DIR$/.idea/Awir_partner.iml" />
-    </modules>
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/solutions/Build/Build.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/Specificatie/Specificatie.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/Testen/Testen.msd" folder="" />
+    </projectModules>
   </component>
 </project>
