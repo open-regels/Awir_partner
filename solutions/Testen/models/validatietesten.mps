@@ -180,7 +180,7 @@
       </node>
     </node>
     <node concept="210ffa" id="2bPoZA72deJ" role="10_$IM">
-      <property role="TrG5h" value="001 geregistreerd partner  als Awir partner" />
+      <property role="TrG5h" value="002 geregistreerd partner  als Awir partner" />
       <node concept="4Oh8J" id="2bPoZA72deK" role="4Ohb1">
         <ref role="3teO_M" node="2bPoZA72deO" resolve="Henk" />
         <ref role="4Oh8G" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
@@ -255,6 +255,82 @@
           <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
           <node concept="2Jx4MH" id="2bPoZA72df6" role="3mzBi6">
             <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="7irrg2HdRM5" role="10_$IM">
+      <property role="TrG5h" value="003 beide ouders biologisch ouders. biologisch o-ouder  als Awir partner" />
+      <node concept="4Oh8J" id="7irrg2HdRM6" role="4Ohb1">
+        <ref role="3teO_M" node="7irrg2HdRMa" resolve="Henk" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3mzBic" id="7irrg2HdRM7" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA736Ff" resolve="biologische co-ouder" />
+          <node concept="4PMua" id="7irrg2HdUlm" role="3mzBi6">
+            <node concept="4PMub" id="7irrg2HdUrf" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdRMp" resolve="Ingrid" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="7irrg2HdRMa" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="7irrg2HdRMb" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="7irrg2HdRMc" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="7irrg2HdRMd" role="4Ohaa">
+        <property role="TrG5h" value="Ingrid" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="7irrg2HdRMe" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="7irrg2HdRMf" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="7irrg2HdRMp" role="4Ohb1">
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <ref role="3teO_M" node="7irrg2HdRMd" resolve="Ingrid" />
+        <node concept="3mzBic" id="7irrg2HdRMq" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA736Fe" resolve="belanghebbende biologische ouder" />
+          <node concept="4PMua" id="7irrg2HdU_1" role="3mzBi6">
+            <node concept="4PMub" id="7irrg2HdUD5" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdRM6" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="7irrg2HdRMt" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="7irrg2HdRMu" role="3mzBi6">
+            <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="7irrg2HdTxX" role="4Ohaa">
+        <property role="TrG5h" value="oudr" />
+        <ref role="4OhPH" to="qhul:2bPoZA732nM" resolve="ouderschap" />
+        <node concept="3_ceKt" id="7irrg2HdTHw" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA732Fj" resolve="belanghebbende biologisch co-ouder" />
+          <node concept="4PMua" id="7irrg2HdTHx" role="3_ceKu">
+            <node concept="4PMub" id="7irrg2HdTTX" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdRMa" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3_ceKt" id="7irrg2HdU3N" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA735Dv" resolve="biologisch ouder" />
+          <node concept="4PMua" id="7irrg2HdU5K" role="3_ceKu">
+            <node concept="4PMub" id="7irrg2HdUbB" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdRMd" resolve="Ingrid" />
+            </node>
           </node>
         </node>
       </node>
