@@ -211,7 +211,7 @@
             <property role="3oM_SC" value="wordt" />
           </node>
           <node concept="3oM_SD" id="46Zshe1xLOM" role="1PaTwD">
-            <property role="3oM_SC" value="voldfaan." />
+            <property role="3oM_SC" value="voldaan." />
           </node>
         </node>
       </node>
@@ -247,13 +247,8 @@
                   <node concept="28AkDQ" id="46Zshe1xL$C" role="2z5HcU">
                     <node concept="1wSDer" id="46Zshe1xLxG" role="28AkDN">
                       <node concept="2z5Mdt" id="46Zshe1xLxH" role="1wSDeq">
-                        <node concept="3_mHL5" id="46Zshe1xLxI" role="2z5D6P">
-                          <node concept="ean_g" id="46Zshe1xLxJ" role="eaaoM">
-                            <ref role="Qu8KH" to="qhul:6K9NNTNme$A" resolve="huwelijk" />
-                          </node>
-                          <node concept="3yS1BT" id="46Zshe1xLxK" role="pQQuc">
-                            <ref role="3yS1Ki" node="6K9NNTNove3" resolve="echtgenoot" />
-                          </node>
+                        <node concept="3yS1BT" id="7irrg2Hfe1T" role="2z5D6P">
+                          <ref role="3yS1Ki" node="46Zshe1xKWc" resolve="huwelijk" />
                         </node>
                         <node concept="28IzFB" id="46Zshe1xLxL" role="2z5HcU">
                           <ref role="28I$VD" to="qhul:6K9NNTNmer3" resolve="verzoek tot echtscheiding" />
@@ -262,13 +257,8 @@
                     </node>
                     <node concept="1wSDer" id="6K9NNTNmeH_" role="28AkDN">
                       <node concept="2z5Mdt" id="6K9NNTNmeHA" role="1wSDeq">
-                        <node concept="3_mHL5" id="6K9NNTNmeHB" role="2z5D6P">
-                          <node concept="ean_g" id="6K9NNTNmeHC" role="eaaoM">
-                            <ref role="Qu8KH" to="qhul:6K9NNTNme$A" resolve="huwelijk" />
-                          </node>
-                          <node concept="3yS1BT" id="6K9NNTNmeHD" role="pQQuc">
-                            <ref role="3yS1Ki" node="6K9NNTNove3" resolve="echtgenoot" />
-                          </node>
+                        <node concept="3yS1BT" id="7irrg2Hfe39" role="2z5D6P">
+                          <ref role="3yS1Ki" node="46Zshe1xKWc" resolve="huwelijk" />
                         </node>
                         <node concept="28IzFB" id="6K9NNTNmeHE" role="2z5HcU">
                           <ref role="28I$VD" to="qhul:6K9NNTNmes3" resolve="verzoek tot scheiding van tafel en bed" />
@@ -426,6 +416,15 @@
   </node>
   <node concept="2bQVlO" id="6K9NNTNowbs">
     <property role="TrG5h" value="Geregistreerd partner Awir partner" />
+    <node concept="3FGEBu" id="7irrg2HfdVL" role="1HSqhF">
+      <node concept="1Pa9Pv" id="7irrg2HfdVM" role="3FGEBv">
+        <node concept="1PaTwC" id="7irrg2HfdXw" role="1PaQFQ">
+          <node concept="3oM_SD" id="7irrg2HfdXx" role="1PaTwD">
+            <property role="3oM_SC" value="Interpre" />
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1HSql3" id="6K9NNTNowbD" role="1HSqhF">
       <property role="TrG5h" value="Awir partner uit samenlevingscontract" />
       <node concept="1wO7pt" id="6K9NNTNowbE" role="kiesI">
@@ -526,7 +525,11 @@
           </node>
           <node concept="16K2u0" id="46Zshe1xLRm" role="3qQBGW">
             <property role="16K2u7" value="https://handboek.toeslagen.nl/htsn/6-partner-partner/#-d5f2ce9d-0b03-42b8-bb4f-74531d27e093" />
-            <property role="16H$SI" value="Handboek Toeslagen: 1.3.1.2 Ook partners op verschillende adressen" />
+            <property role="16H$SI" value="Handboek Toeslagen: 1.3.1.1 Ook partners op verschillende adressen" />
+          </node>
+          <node concept="16K2u0" id="7irrg2HfdXy" role="3qQBGW">
+            <property role="16K2u7" value="https://handboek.toeslagen.nl/htsn/6-partner-partner/#-d5f2ce9d-0b03-42b8-bb4f-74531d27e093" />
+            <property role="16H$SI" value="Handboek Toeslagen 1.3.1.1.2 Uitzondering bij verzoek scheiding (van tafel en bed)" />
           </node>
         </node>
       </node>
@@ -598,7 +601,7 @@
   </node>
   <node concept="G7n1F" id="1glJXBECF5N">
     <property role="TrG5h" value="Awir" />
-    <property role="G7n0a" value="https://wetten.overheid.nl/BWBR0018472" />
+    <property role="G7n0a" value="https://wetten.overheid.nl/jci1.3:c:BWBR0018472" />
     <property role="3GE5qa" value="bronnen" />
   </node>
   <node concept="2bQVlO" id="2bPoZA72WqZ">
@@ -622,7 +625,7 @@
             <property role="3oM_SC" value="mogelijke" />
           </node>
           <node concept="3oM_SD" id="7irrg2HdHHi" role="1PaTwD">
-            <property role="3oM_SC" value="combinaites" />
+            <property role="3oM_SC" value="combinaties" />
           </node>
           <node concept="3oM_SD" id="7irrg2HdHL7" role="1PaTwD">
             <property role="3oM_SC" value="van" />
@@ -663,7 +666,7 @@
             <property role="3oM_SC" value="co-ouder" />
           </node>
           <node concept="3oM_SD" id="7irrg2HdIJF" role="1PaTwD">
-            <property role="3oM_SC" value="beide" />
+            <property role="3oM_SC" value="beiden" />
           </node>
           <node concept="3oM_SD" id="7irrg2HdILA" role="1PaTwD">
             <property role="3oM_SC" value="juridisch" />
