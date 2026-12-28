@@ -75,7 +75,7 @@
     </language>
   </registry>
   <node concept="1rXTK1" id="6K9NNTNmjNN">
-    <property role="TrG5h" value="regeltest Echtgenoot" />
+    <property role="TrG5h" value="Echtgenoot" />
     <node concept="2ljwA5" id="6K9NNTNmjNO" role="3Na4y7">
       <node concept="2ljiaL" id="6K9NNTNmjNP" role="2ljwA6">
         <property role="2ljiaO" value="2026" />
@@ -209,7 +209,7 @@
     </node>
   </node>
   <node concept="1rXTK1" id="6K9NNTNn9uP">
-    <property role="TrG5h" value="regeltest AWIR-Partner uit huwelijk" />
+    <property role="TrG5h" value="Awir partner uit huwelijk" />
     <node concept="2ljwA5" id="6K9NNTNn9uQ" role="3Na4y7">
       <node concept="2ljiaL" id="6K9NNTNn9uR" role="2ljwA6">
         <property role="2ljiaO" value="2026" />
@@ -228,7 +228,7 @@
       <property role="2ljiaM" value="1" />
     </node>
     <node concept="1rXTKl" id="6K9NNTNn9uU" role="vfxHU">
-      <ref role="1G6pT_" to="i6wz:6K9NNTNmdwW" resolve="AWIR-Partner uit huwelijk" />
+      <ref role="1G6pT_" to="i6wz:6K9NNTNmdwW" resolve="Awir partner uit huwelijk" />
     </node>
     <node concept="210ffa" id="6K9NNTNn9uV" role="10_$IM">
       <property role="TrG5h" value="001 huwelijk helemaal heel, woonadres gelijk" />
@@ -454,7 +454,7 @@
     </node>
   </node>
   <node concept="1rXTK1" id="6K9NNTNoxAS">
-    <property role="TrG5h" value="regeltest AWIR-Partner uit samenlevingscontract" />
+    <property role="TrG5h" value="Awir partner uit samenlevingscontract" />
     <node concept="2ljwA5" id="6K9NNTNoxAT" role="3Na4y7">
       <node concept="2ljiaL" id="6K9NNTNoxAU" role="2ljwA6">
         <property role="2ljiaO" value="2026" />
@@ -473,7 +473,7 @@
       <property role="2ljiaM" value="1" />
     </node>
     <node concept="1rXTKl" id="6K9NNTNoxAX" role="vfxHU">
-      <ref role="1G6pT_" to="i6wz:6K9NNTNowbD" resolve="AWIR-Partner uit samenlevingscontract" />
+      <ref role="1G6pT_" to="i6wz:6K9NNTNowbD" resolve="Awir partner uit samenlevingscontract" />
     </node>
     <node concept="210ffa" id="6K9NNTNoxAY" role="10_$IM">
       <property role="TrG5h" value="001 samenlevingscontract, woonadres  doett er niet toe" />
@@ -677,7 +677,7 @@
     </node>
   </node>
   <node concept="1rXTK1" id="6K9NNTNoykX">
-    <property role="TrG5h" value="regeltest Samenlevingspartner" />
+    <property role="TrG5h" value="Geregistreerd partner" />
     <node concept="2ljwA5" id="6K9NNTNoykY" role="3Na4y7">
       <node concept="2ljiaL" id="6K9NNTNoykZ" role="2ljwA6">
         <property role="2ljiaO" value="2026" />
@@ -696,7 +696,7 @@
       <property role="2ljiaM" value="1" />
     </node>
     <node concept="1rXTKl" id="6K9NNTNoylh" role="vfxHU">
-      <ref role="1G6pT_" to="i6wz:6K9NNTNowce" resolve="Samenlevingspartner" />
+      <ref role="1G6pT_" to="i6wz:6K9NNTNowce" resolve="Geregistreerd partner" />
     </node>
     <node concept="210ffa" id="6K9NNTNoyrp" role="10_$IM">
       <property role="TrG5h" value="001 geregistreerd ;partner" />
@@ -782,6 +782,709 @@
       <node concept="4OhPC" id="2bPoZA72fDl" role="4Ohaa">
         <property role="TrG5h" value="Isa" />
         <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+      </node>
+    </node>
+  </node>
+  <node concept="1rXTK1" id="2bPoZA73VqK">
+    <property role="TrG5h" value="Awir partner door biologisch ouderschap" />
+    <node concept="2ljwA5" id="2bPoZA73VqL" role="3Na4y7">
+      <node concept="2ljiaL" id="2bPoZA73VqM" role="2ljwA6">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="1" />
+        <property role="2ljiaM" value="1" />
+      </node>
+      <node concept="2ljiaL" id="2bPoZA73VqN" role="2ljwA7">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="12" />
+        <property role="2ljiaM" value="31" />
+      </node>
+    </node>
+    <node concept="2ljiaL" id="2bPoZA73VqO" role="1lUMLE">
+      <property role="2ljiaO" value="2026" />
+      <property role="2ljiaN" value="7" />
+      <property role="2ljiaM" value="1" />
+    </node>
+    <node concept="1rXTKl" id="2bPoZA73VyA" role="vfxHU">
+      <ref role="1G6pT_" to="i6wz:2bPoZA72WJZ" resolve="Awir partner door biologisch ouderschap" />
+    </node>
+    <node concept="210ffa" id="2bPoZA73Xol" role="10_$IM">
+      <property role="TrG5h" value="001 biologische co-ouder en zelfde adres" />
+      <node concept="4Oh8J" id="2bPoZA73Xom" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA73Xon" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA73YZY" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA73Z3Q" role="3mzBi6">
+            <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA73XqJ" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA73XZj" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA73XZk" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA73Yth" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA736Ff" resolve="biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA73Yz1" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA73YAV" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA73Xon" resolve="Isa" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA73Xon" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA73XoC" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA73XoD" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="2bPoZA73ZzT" role="10_$IM">
+      <property role="TrG5h" value="002 biologische co-ouder en adres verschilt" />
+      <node concept="4Oh8J" id="2bPoZA73ZzU" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA73Z$3" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA73ZzV" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA73ZRV" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA73ZzX" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA73ZzY" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA73ZzZ" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA73Z$0" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA736Ff" resolve="biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA73Z$1" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA73Z$2" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA73Z$3" resolve="Isa" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA73Z$3" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA73Z$4" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA73Z$5" role="3_ceKu">
+            <property role="2JwNin" value="AnderPostcodeHuisnr" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="2bPoZA7400r" role="10_$IM">
+      <property role="TrG5h" value="002 geen biologische co-ouder en adres gelijk" />
+      <node concept="4Oh8J" id="2bPoZA7400s" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA7400_" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA7400t" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA7400u" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA7400v" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA7400w" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA7400x" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA7400y" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA736Ff" resolve="biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA7400z" role="3_ceKu" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA7400_" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA7400A" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA7400B" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1rXTK1" id="2bPoZA740LG">
+    <property role="TrG5h" value="Awir partner door juridisch ouderschap 2" />
+    <node concept="2ljwA5" id="2bPoZA740LH" role="3Na4y7">
+      <node concept="2ljiaL" id="2bPoZA740LI" role="2ljwA6">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="1" />
+        <property role="2ljiaM" value="1" />
+      </node>
+      <node concept="2ljiaL" id="2bPoZA740LJ" role="2ljwA7">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="12" />
+        <property role="2ljiaM" value="31" />
+      </node>
+    </node>
+    <node concept="2ljiaL" id="2bPoZA740LK" role="1lUMLE">
+      <property role="2ljiaO" value="2026" />
+      <property role="2ljiaN" value="7" />
+      <property role="2ljiaM" value="1" />
+    </node>
+    <node concept="1rXTKl" id="2bPoZA740LL" role="vfxHU">
+      <ref role="1G6pT_" to="i6wz:2bPoZA73mIU" resolve="Awir partner door juridisch ouderschap 2" />
+    </node>
+    <node concept="210ffa" id="2bPoZA740LM" role="10_$IM">
+      <property role="TrG5h" value="001 belanghebbene is biologische co-ouder en zelfde adres" />
+      <node concept="4Oh8J" id="2bPoZA740LN" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA740LW" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA740LO" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA740LP" role="3mzBi6">
+            <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA740LQ" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA740LR" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA740LS" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA740LT" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73hUy" resolve="juridische co-ouder" />
+          <node concept="4PMua" id="2bPoZA748Qv" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA748Ur" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA740LW" resolve="Isa" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA740LW" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA740LX" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA740LY" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA744DP" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73hUx" resolve="belanghebbende biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA7494a" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA7496f" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA740LQ" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="2bPoZA7420K" role="10_$IM">
+      <property role="TrG5h" value="002 belanghebbende is biologische co-ouder en adres verschilt" />
+      <node concept="4Oh8J" id="2bPoZA7420L" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA7420U" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA7420M" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA7420N" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA7420O" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA7420P" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA7420Q" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA7420R" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73hUy" resolve="juridische co-ouder" />
+          <node concept="4PMua" id="2bPoZA749I0" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA749NT" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA7420U" resolve="Isa" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA7420U" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA7420V" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA7420W" role="3_ceKu">
+            <property role="2JwNin" value="AnderPostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA7450y" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73hUx" resolve="belanghebbende biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA749TO" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA749XN" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA7420O" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="2bPoZA740Mc" role="10_$IM">
+      <property role="TrG5h" value="003 belanghebbende is geen juridische co-ouder en adres gelijk" />
+      <node concept="4Oh8J" id="2bPoZA740Md" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA740Ml" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA740Me" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA740Mf" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA740Mg" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA740Mh" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA740Mi" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA740Mj" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73hUy" resolve="juridische co-ouder" />
+          <node concept="4PMua" id="2bPoZA74afj" role="3_ceKu" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA740Ml" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA740Mm" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA740Mn" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA745s8" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73hUx" resolve="belanghebbende biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA74a7y" role="3_ceKu" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1rXTK1" id="2bPoZA746an">
+    <property role="TrG5h" value="Awir partner door juridisch ouderschap 1" />
+    <node concept="2ljwA5" id="2bPoZA746ao" role="3Na4y7">
+      <node concept="2ljiaL" id="2bPoZA746ap" role="2ljwA6">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="1" />
+        <property role="2ljiaM" value="1" />
+      </node>
+      <node concept="2ljiaL" id="2bPoZA746aq" role="2ljwA7">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="12" />
+        <property role="2ljiaM" value="31" />
+      </node>
+    </node>
+    <node concept="2ljiaL" id="2bPoZA746ar" role="1lUMLE">
+      <property role="2ljiaO" value="2026" />
+      <property role="2ljiaN" value="7" />
+      <property role="2ljiaM" value="1" />
+    </node>
+    <node concept="1rXTKl" id="2bPoZA746as" role="vfxHU">
+      <ref role="1G6pT_" to="i6wz:2bPoZA73erM" resolve="Awir partner door juridisch ouderschap 1" />
+    </node>
+    <node concept="210ffa" id="2bPoZA746at" role="10_$IM">
+      <property role="TrG5h" value="001 belanghebbene juridische ouder en zelfde adres" />
+      <node concept="4Oh8J" id="2bPoZA746au" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA746aB" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA746av" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA746aw" role="3mzBi6">
+            <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA746ax" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA746ay" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA746az" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA746a$" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73jau" resolve="biologische co-ouder 2" />
+          <node concept="4PMua" id="2bPoZA746a_" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA746aA" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA746aB" resolve="Isa" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA746aB" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA746aC" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA746aD" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA746aE" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73jat" resolve="belanghebbende juridische co-ouder" />
+          <node concept="4PMua" id="2bPoZA746aF" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA746aG" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA746ax" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="2bPoZA746aH" role="10_$IM">
+      <property role="TrG5h" value="002 juridische co-ouder en adres verschilt" />
+      <node concept="4Oh8J" id="2bPoZA746aI" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA746aR" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA746aJ" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA746aK" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA746aL" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA746aM" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA746aN" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA746aO" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73jau" resolve="biologische co-ouder 2" />
+          <node concept="4PMua" id="2bPoZA746aP" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA746aQ" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA746aR" resolve="Isa" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA746aR" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA746aS" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA746aT" role="3_ceKu">
+            <property role="2JwNin" value="AnderPostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA746aU" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73jat" resolve="belanghebbende juridische co-ouder" />
+          <node concept="4PMua" id="2bPoZA746aV" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA746aW" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA746aL" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="2bPoZA746aX" role="10_$IM">
+      <property role="TrG5h" value="003 geen juridische co-ouder en adres gelijk" />
+      <node concept="4Oh8J" id="2bPoZA746aY" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA746b6" resolve="Isa" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA746aZ" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:6K9NNTNmeaN" resolve="Awir partner" />
+          <node concept="2Jx4MH" id="2bPoZA746b0" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA746b1" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3_ceKt" id="2bPoZA746b2" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9b$" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA746b3" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA746b4" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73jau" resolve="biologische co-ouder 2" />
+          <node concept="4PMua" id="2bPoZA746b5" role="3_ceKu" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA746b6" role="4Ohaa">
+        <property role="TrG5h" value="Isa" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3_ceKt" id="2bPoZA746b7" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:6K9NNTNo9dF" resolve="geregistreerd woonadres " />
+          <node concept="2JwNib" id="2bPoZA746b8" role="3_ceKu">
+            <property role="2JwNin" value="PostcodeHuisnr" />
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA746b9" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73jat" resolve="belanghebbende juridische co-ouder" />
+          <node concept="4PMua" id="2bPoZA746ba" role="3_ceKu" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1rXTK1" id="2bPoZA74aOv">
+    <property role="TrG5h" value="Biologische co-ouder 1" />
+    <node concept="2ljwA5" id="2bPoZA74aOw" role="3Na4y7">
+      <node concept="2ljiaL" id="2bPoZA74aOx" role="2ljwA6">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="1" />
+        <property role="2ljiaM" value="1" />
+      </node>
+      <node concept="2ljiaL" id="2bPoZA74aOy" role="2ljwA7">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="12" />
+        <property role="2ljiaM" value="31" />
+      </node>
+    </node>
+    <node concept="2ljiaL" id="2bPoZA74aOz" role="1lUMLE">
+      <property role="2ljiaO" value="2026" />
+      <property role="2ljiaN" value="7" />
+      <property role="2ljiaM" value="1" />
+    </node>
+    <node concept="1rXTKl" id="2bPoZA74aUr" role="vfxHU">
+      <ref role="1G6pT_" to="i6wz:2bPoZA72ZcN" resolve="Biologische co-ouder 1" />
+    </node>
+    <node concept="210ffa" id="2bPoZA74bdB" role="10_$IM">
+      <property role="TrG5h" value="001" />
+      <node concept="4Oh8J" id="2bPoZA74bdC" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA74b_l" resolve="Henk" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3mzBic" id="2bPoZA74e2C" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA736Ff" resolve="biologische co-ouder" />
+          <node concept="4PMua" id="2bPoZA74g8$" role="3mzBi6">
+            <node concept="4PMub" id="2bPoZA74jjt" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74dih" resolve="Imelda" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="2bPoZA74dih" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA74bdD" resolve="Imelda" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="2bPoZA74eYR" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA736Fe" resolve="belanghebbende biologische ouder" />
+          <node concept="4PMua" id="2bPoZA74j3N" role="3mzBi6">
+            <node concept="4PMub" id="2bPoZA74jft" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74bdC" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA74b_l" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="4OhPC" id="2bPoZA74bdD" role="4Ohaa">
+        <property role="TrG5h" value="Imelda" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+      </node>
+      <node concept="4OhPC" id="2bPoZA74bdU" role="4Ohaa">
+        <property role="TrG5h" value="oudr" />
+        <ref role="4OhPH" to="qhul:2bPoZA732nM" resolve="ouderschap" />
+        <node concept="3_ceKt" id="7irrg2Hduc6" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA732Fj" resolve="belanghebbende biologisch co-ouder" />
+          <node concept="4PMua" id="7irrg2Hduc7" role="3_ceKu">
+            <node concept="4PMub" id="7irrg2Hdug9" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74b_l" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+        <node concept="3_ceKt" id="7irrg2Hduk9" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA735Dv" resolve="biologisch ouder" />
+          <node concept="4PMua" id="7irrg2Hdume" role="3_ceKu">
+            <node concept="4PMub" id="7irrg2Hdus9" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74bdD" resolve="Imelda" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1rXTK1" id="2bPoZA74jKR">
+    <property role="TrG5h" value="Biologische co-ouder 2" />
+    <node concept="2ljwA5" id="2bPoZA74jKS" role="3Na4y7">
+      <node concept="2ljiaL" id="2bPoZA74jKT" role="2ljwA6">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="1" />
+        <property role="2ljiaM" value="1" />
+      </node>
+      <node concept="2ljiaL" id="2bPoZA74jKU" role="2ljwA7">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="12" />
+        <property role="2ljiaM" value="31" />
+      </node>
+    </node>
+    <node concept="2ljiaL" id="2bPoZA74jKV" role="1lUMLE">
+      <property role="2ljiaO" value="2026" />
+      <property role="2ljiaN" value="7" />
+      <property role="2ljiaM" value="1" />
+    </node>
+    <node concept="1rXTKl" id="2bPoZA74jKW" role="vfxHU">
+      <ref role="1G6pT_" to="i6wz:2bPoZA73nrA" resolve="Biologische co-ouder 2" />
+    </node>
+    <node concept="210ffa" id="2bPoZA74jKX" role="10_$IM">
+      <property role="TrG5h" value="001" />
+      <node concept="4Oh8J" id="2bPoZA74jKY" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA74jL6" resolve="Henk" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3mzBic" id="2bPoZA74jKZ" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA73jau" resolve="biologische co-ouder 2" />
+          <node concept="4PMua" id="2bPoZA74kuU" role="3mzBi6">
+            <node concept="4PMub" id="2bPoZA74kyX" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74jL2" resolve="Imelda" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="2bPoZA74jL2" role="4Ohb1">
+        <ref role="3teO_M" node="2bPoZA74jL7" resolve="Imelda" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="7irrg2HdC9x" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA73jat" resolve="belanghebbende juridische co-ouder" />
+          <node concept="4PMua" id="7irrg2HdC9z" role="3mzBi6">
+            <node concept="4PMub" id="7irrg2HdCdx" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74jKY" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="2bPoZA74jL6" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="4OhPC" id="2bPoZA74jL7" role="4Ohaa">
+        <property role="TrG5h" value="Imelda" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+      </node>
+      <node concept="4OhPC" id="2bPoZA74jL8" role="4Ohaa">
+        <property role="TrG5h" value="oudr" />
+        <ref role="4OhPH" to="qhul:2bPoZA732nM" resolve="ouderschap" />
+        <node concept="3_ceKt" id="2bPoZA74jL9" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA735Dv" resolve="biologisch ouder" />
+          <node concept="4PMua" id="2bPoZA74jLa" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA74jLb" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74jL7" resolve="Imelda" />
+            </node>
+          </node>
+        </node>
+        <node concept="3_ceKt" id="2bPoZA74jLc" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73g8x" resolve="belanghebbende juridisch co-ouder" />
+          <node concept="4PMua" id="2bPoZA74kjc" role="3_ceKu">
+            <node concept="4PMub" id="2bPoZA74kld" role="4PMue">
+              <ref role="4PMuN" node="2bPoZA74jL6" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1rXTK1" id="7irrg2HdGqF">
+    <property role="TrG5h" value="Juridische co-ouder" />
+    <node concept="2ljwA5" id="7irrg2HdGqG" role="3Na4y7">
+      <node concept="2ljiaL" id="7irrg2HdGqH" role="2ljwA6">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="1" />
+        <property role="2ljiaM" value="1" />
+      </node>
+      <node concept="2ljiaL" id="7irrg2HdGqI" role="2ljwA7">
+        <property role="2ljiaO" value="2026" />
+        <property role="2ljiaN" value="12" />
+        <property role="2ljiaM" value="31" />
+      </node>
+    </node>
+    <node concept="2ljiaL" id="7irrg2HdGqJ" role="1lUMLE">
+      <property role="2ljiaO" value="2026" />
+      <property role="2ljiaN" value="7" />
+      <property role="2ljiaM" value="1" />
+    </node>
+    <node concept="1rXTKl" id="7irrg2HdGqK" role="vfxHU">
+      <ref role="1G6pT_" to="i6wz:2bPoZA73pDT" resolve="Juridische co-ouder" />
+    </node>
+    <node concept="210ffa" id="7irrg2HdGqL" role="10_$IM">
+      <property role="TrG5h" value="001" />
+      <node concept="4Oh8J" id="7irrg2HdGqM" role="4Ohb1">
+        <ref role="3teO_M" node="7irrg2HdGqU" resolve="Henk" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+        <node concept="3mzBic" id="7irrg2HdGqN" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA73hUy" resolve="juridische co-ouder" />
+          <node concept="4PMua" id="7irrg2HdLgs" role="3mzBi6">
+            <node concept="4PMub" id="7irrg2HdLku" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdGqQ" resolve="Imelda" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="7irrg2HdGqQ" role="4Ohb1">
+        <ref role="3teO_M" node="7irrg2HdGqV" resolve="Imelda" />
+        <ref role="4Oh8G" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+        <node concept="3mzBic" id="7irrg2HdGqR" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" to="qhul:2bPoZA73hUx" resolve="belanghebbende biologische co-ouder" />
+          <node concept="4PMua" id="7irrg2HdL2F" role="3mzBi6">
+            <node concept="4PMub" id="7irrg2HdL6H" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdGqM" resolve="Henk" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="7irrg2HdGqU" role="4Ohaa">
+        <property role="TrG5h" value="Henk" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="4OhPC" id="7irrg2HdGqV" role="4Ohaa">
+        <property role="TrG5h" value="Imelda" />
+        <ref role="4OhPH" to="qhul:6K9NNTNmbS$" resolve="persoon" />
+      </node>
+      <node concept="4OhPC" id="7irrg2HdGqW" role="4Ohaa">
+        <property role="TrG5h" value="oudr" />
+        <ref role="4OhPH" to="qhul:2bPoZA732nM" resolve="ouderschap" />
+        <node concept="3_ceKt" id="7irrg2HdGqX" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA73gNI" resolve="juridisch ouder" />
+          <node concept="4PMua" id="7irrg2HdO1k" role="3_ceKu">
+            <node concept="4PMub" id="7irrg2HdO5d" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdGqV" resolve="Imelda" />
+            </node>
+          </node>
+        </node>
+        <node concept="3_ceKt" id="7irrg2HdGr0" role="4OhPJ">
+          <ref role="3_ceKs" to="qhul:2bPoZA732Fj" resolve="belanghebbende biologisch co-ouder" />
+          <node concept="4PMua" id="7irrg2HdMlC" role="3_ceKu">
+            <node concept="4PMub" id="7irrg2HdMnD" role="4PMue">
+              <ref role="4PMuN" node="7irrg2HdGqU" resolve="Henk" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
   </node>

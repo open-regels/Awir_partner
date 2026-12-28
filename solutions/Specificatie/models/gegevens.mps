@@ -38,7 +38,6 @@
       <concept id="8878823228840241647" name="gegevensspraak.structure.TekstType" flags="ng" index="THod0" />
       <concept id="8989128614612178023" name="gegevensspraak.structure.Naamwoord" flags="ngI" index="16ZtyY">
         <property id="8989128614612178052" name="isOnzijdig" index="16Ztxt" />
-        <property id="8989128614612178055" name="meervoudsvorm" index="16Ztxu" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -116,108 +115,66 @@
         <property role="3uiUDc" value="true" />
       </node>
     </node>
-    <node concept="3FGEBu" id="6K9NNTNmddK" role="2bv6Cn">
-      <node concept="1Pa9Pv" id="6K9NNTNmddL" role="3FGEBv">
-        <node concept="1PaTwC" id="6K9NNTNmddM" role="1PaQFQ">
-          <node concept="3oM_SD" id="6K9NNTNmddN" role="1PaTwD">
-            <property role="3oM_SC" value="Dit" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde8" role="1PaTwD">
-            <property role="3oM_SC" value="basale" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmddU" role="1PaTwD">
-            <property role="3oM_SC" value="feittype" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmddX" role="1PaTwD">
-            <property role="3oM_SC" value="beschrijft" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmddY" role="1PaTwD">
-            <property role="3oM_SC" value="het" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmddZ" role="1PaTwD">
-            <property role="3oM_SC" value="verband" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde0" role="1PaTwD">
-            <property role="3oM_SC" value="tussen" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde1" role="1PaTwD">
-            <property role="3oM_SC" value="de" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde2" role="1PaTwD">
-            <property role="3oM_SC" value="belanghebbende" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde3" role="1PaTwD">
-            <property role="3oM_SC" value="en" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde4" role="1PaTwD">
-            <property role="3oM_SC" value="andere" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde5" role="1PaTwD">
-            <property role="3oM_SC" value="personen" />
-          </node>
-        </node>
-        <node concept="1PaTwC" id="6K9NNTNmdea" role="1PaQFQ">
-          <node concept="3oM_SD" id="6K9NNTNmde9" role="1PaTwD">
-            <property role="3oM_SC" value="MvK" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeU" role="1PaTwD">
-            <property role="3oM_SC" value="Het" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeA" role="1PaTwD">
-            <property role="3oM_SC" value="woord" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeC" role="1PaTwD">
-            <property role="3oM_SC" value="'relatie'" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeD" role="1PaTwD">
-            <property role="3oM_SC" value="heeft" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeG" role="1PaTwD">
-            <property role="3oM_SC" value="een" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeH" role="1PaTwD">
-            <property role="3oM_SC" value="juridische" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeK" role="1PaTwD">
-            <property role="3oM_SC" value="lading," />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeL" role="1PaTwD">
-            <property role="3oM_SC" value="daarom" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeM" role="1PaTwD">
-            <property role="3oM_SC" value="is" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeR" role="1PaTwD">
-            <property role="3oM_SC" value="gekozen" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeS" role="1PaTwD">
-            <property role="3oM_SC" value="voor" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmdeT" role="1PaTwD">
-            <property role="3oM_SC" value="'verband'" />
-          </node>
-          <node concept="3oM_SD" id="6K9NNTNmde6" role="1PaTwD">
-            <property role="3oM_SC" value="" />
-          </node>
-        </node>
-      </node>
+    <node concept="1uxNW$" id="6K9NNTNmdlp" role="2bv6Cn" />
+    <node concept="1uxNW$" id="6K9NNTNo87V" role="2bv6Cn" />
+    <node concept="2bvS6$" id="2bPoZA732nM" role="2bv6Cn">
+      <property role="16Ztxt" value="true" />
+      <property role="TrG5h" value="ouderschap" />
     </node>
-    <node concept="2mG0Cb" id="6K9NNTNmbZc" role="2bv6Cn">
-      <property role="TrG5h" value="belanghebbende heeft verband met personen" />
-      <node concept="2mG0Ck" id="6K9NNTNmbZd" role="2mG0Ct">
+    <node concept="1uxNW$" id="2bPoZA732nS" role="2bv6Cn" />
+  </node>
+  <node concept="2bv6Cm" id="2bPoZA72Zyr">
+    <property role="TrG5h" value="Feittypen geregistreerd partnerschap" />
+    <node concept="2mG0Cb" id="6K9NNTNowrZ" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende heeft samenlevingspartner" />
+      <node concept="2mG0Ck" id="6K9NNTNows0" role="2mG0Ct">
         <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="belanghebbende bij verband" />
-        <property role="2mCGrO" value="heeft een verband met" />
+        <property role="TrG5h" value="belanghebbende samenlevingspartner" />
+        <property role="2mCGrO" value="heeft" />
         <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
       </node>
-      <node concept="2mG0Ck" id="6K9NNTNmbZe" role="2mG0Ct">
-        <property role="u$DAK" value="false" />
-        <property role="TrG5h" value="persoon in verband" />
-        <property role="16Ztxu" value="personen in verband" />
+      <node concept="2mG0Ck" id="6K9NNTNows1" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="geregistreerde partner" />
         <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
       </node>
     </node>
-    <node concept="1uxNW$" id="6K9NNTNmdlp" role="2bv6Cn" />
+    <node concept="1uxNW$" id="6K9NNTNow$Y" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="6K9NNTNowmI" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende is partij in samenlevingscontract " />
+      <node concept="2mG0Ck" id="6K9NNTNowmJ" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="belanghebbende in samenlevingscontract " />
+        <property role="2mCGrO" value="is partij in" />
+        <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="2mG0Ck" id="6K9NNTNowmK" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="samenlevingscontract " />
+        <property role="16Ztxt" value="true" />
+        <ref role="1fE_qF" node="6K9NNTNowpt" resolve="samenlevingscontract" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="6K9NNTNmexx" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="6K9NNTNowmY" role="2bv6Cn">
+      <property role="TrG5h" value="partner is partij in samenlevingscontract " />
+      <node concept="2mG0Ck" id="6K9NNTNowmZ" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="partner in samenlevingscontract " />
+        <property role="2mCGrO" value="is partij in" />
+        <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
+      </node>
+      <node concept="2mG0Ck" id="6K9NNTNown0" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="samenlevingscontract " />
+        <property role="16Ztxt" value="true" />
+        <ref role="1fE_qF" node="6K9NNTNowpt" resolve="samenlevingscontract" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="2bPoZA72Zys" role="2bv6Cn" />
+  </node>
+  <node concept="2bv6Cm" id="2bPoZA730qv">
+    <property role="TrG5h" value="Feittypen echtgenoot" />
     <node concept="2mG0Cb" id="6K9NNTNmdlc" role="2bv6Cn">
       <property role="TrG5h" value="belanghebbende heeft echtgenoot" />
       <node concept="2mG0Ck" id="6K9NNTNmdld" role="2mG0Ct">
@@ -269,6 +226,7 @@
         <ref role="1fE_qF" node="6K9NNTNmeua" resolve="huwelijk" />
       </node>
     </node>
+    <node concept="1uxNW$" id="2bPoZA731_u" role="2bv6Cn" />
     <node concept="2mG0Cb" id="6K9NNTNme$$" role="2bv6Cn">
       <property role="TrG5h" value="partner is partij in huwelijk" />
       <node concept="2mG0Ck" id="6K9NNTNme$_" role="2mG0Ct">
@@ -285,53 +243,154 @@
       </node>
     </node>
     <node concept="1uxNW$" id="6K9NNTNowmX" role="2bv6Cn" />
-    <node concept="2mG0Cb" id="6K9NNTNowrZ" role="2bv6Cn">
-      <property role="TrG5h" value="belanghebbende heeft samenlevingspartner" />
-      <node concept="2mG0Ck" id="6K9NNTNows0" role="2mG0Ct">
+    <node concept="1uxNW$" id="2bPoZA730qw" role="2bv6Cn" />
+  </node>
+  <node concept="2bv6Cm" id="2bPoZA731Sz">
+    <property role="TrG5h" value="Feittypen kind" />
+    <node concept="2mG0Cb" id="2bPoZA736Fd" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende biologische ouder  heeft biologische co-ouder" />
+      <node concept="2mG0Ck" id="2bPoZA736Fe" role="2mG0Ct">
         <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="belanghebbende samenlevingspartner" />
+        <property role="TrG5h" value="belanghebbende biologische ouder" />
         <property role="2mCGrO" value="heeft" />
         <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
       </node>
-      <node concept="2mG0Ck" id="6K9NNTNows1" role="2mG0Ct">
+      <node concept="2mG0Ck" id="2bPoZA736Ff" role="2mG0Ct">
         <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="geregistreerde partner" />
+        <property role="TrG5h" value="biologische co-ouder" />
         <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
       </node>
     </node>
-    <node concept="1uxNW$" id="6K9NNTNow$Y" role="2bv6Cn" />
-    <node concept="2mG0Cb" id="6K9NNTNowmI" role="2bv6Cn">
-      <property role="TrG5h" value="belanghebbende is partij in samenlevingscontract " />
-      <node concept="2mG0Ck" id="6K9NNTNowmJ" role="2mG0Ct">
+    <node concept="1uxNW$" id="2bPoZA737Y0" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="2bPoZA73hUw" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende biologische ouder heeft juridische co-ouder" />
+      <node concept="2mG0Ck" id="2bPoZA73hUx" role="2mG0Ct">
         <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="belanghebbende in samenlevingscontract " />
-        <property role="2mCGrO" value="is partij in" />
+        <property role="TrG5h" value="belanghebbende biologische co-ouder" />
+        <property role="2mCGrO" value="heeft" />
         <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
       </node>
-      <node concept="2mG0Ck" id="6K9NNTNowmK" role="2mG0Ct">
+      <node concept="2mG0Ck" id="2bPoZA73hUy" role="2mG0Ct">
         <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="samenlevingscontract " />
-        <property role="16Ztxt" value="true" />
-        <ref role="1fE_qF" node="6K9NNTNowpt" resolve="samenlevingscontract" />
-      </node>
-    </node>
-    <node concept="1uxNW$" id="6K9NNTNmexx" role="2bv6Cn" />
-    <node concept="2mG0Cb" id="6K9NNTNowmY" role="2bv6Cn">
-      <property role="TrG5h" value="partner is partij in samenlevingscontract " />
-      <node concept="2mG0Ck" id="6K9NNTNowmZ" role="2mG0Ct">
-        <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="partner in samenlevingscontract " />
-        <property role="2mCGrO" value="is partij in" />
+        <property role="TrG5h" value="juridische co-ouder" />
         <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
       </node>
-      <node concept="2mG0Ck" id="6K9NNTNown0" role="2mG0Ct">
+    </node>
+    <node concept="1uxNW$" id="2bPoZA73hMR" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="2bPoZA73jas" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende juridische ouder heeft biologische co-ouder" />
+      <node concept="2mG0Ck" id="2bPoZA73jat" role="2mG0Ct">
         <property role="u$DAK" value="true" />
-        <property role="TrG5h" value="samenlevingscontract " />
-        <property role="16Ztxt" value="true" />
-        <ref role="1fE_qF" node="6K9NNTNowpt" resolve="samenlevingscontract" />
+        <property role="TrG5h" value="belanghebbende juridische co-ouder" />
+        <property role="2mCGrO" value="heeft" />
+        <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="2mG0Ck" id="2bPoZA73jau" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="biologische co-ouder 2" />
+        <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
       </node>
     </node>
-    <node concept="1uxNW$" id="6K9NNTNo87V" role="2bv6Cn" />
+    <node concept="1uxNW$" id="2bPoZA73jcv" role="2bv6Cn" />
+    <node concept="3FGEBu" id="2bPoZA734Tu" role="2bv6Cn">
+      <node concept="1Pa9Pv" id="2bPoZA734Tv" role="3FGEBv">
+        <node concept="1PaTwC" id="2bPoZA734Tw" role="1PaQFQ">
+          <node concept="3oM_SD" id="2bPoZA734Tx" role="1PaTwD">
+            <property role="3oM_SC" value="Ontwerpbeslissing" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA735zI" role="1PaTwD">
+            <property role="3oM_SC" value="Uitgegaan" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA734Xm" role="1PaTwD">
+            <property role="3oM_SC" value="van" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA734Xo" role="1PaTwD">
+            <property role="3oM_SC" value="één" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA7351d" role="1PaTwD">
+            <property role="3oM_SC" value="ouderschap" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA73538" role="1PaTwD">
+            <property role="3oM_SC" value="tussen" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA73553" role="1PaTwD">
+            <property role="3oM_SC" value="belanghebbende" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA735aM" role="1PaTwD">
+            <property role="3oM_SC" value="en" />
+          </node>
+          <node concept="3oM_SD" id="2bPoZA735eD" role="1PaTwD">
+            <property role="3oM_SC" value="persoon," />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2mG0Cb" id="2bPoZA732Fi" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende is biologische ouder" />
+      <node concept="2mG0Ck" id="2bPoZA732Fj" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="belanghebbende biologisch co-ouder" />
+        <property role="2mCGrO" value="heeft " />
+        <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="2mG0Ck" id="2bPoZA732Fk" role="2mG0Ct">
+        <property role="TrG5h" value="ouderschap" />
+        <property role="16Ztxt" value="true" />
+        <property role="u$DAK" value="true" />
+        <ref role="1fE_qF" node="2bPoZA732nM" resolve="ouderschap" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="2bPoZA73g9r" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="2bPoZA73g8w" role="2bv6Cn">
+      <property role="TrG5h" value="belanghebbende is juridische ouder" />
+      <node concept="2mG0Ck" id="2bPoZA73g8x" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="belanghebbende juridisch co-ouder" />
+        <property role="2mCGrO" value="heeft " />
+        <ref role="1fE_qF" node="6K9NNTNmd9p" resolve="belanghebbende" />
+      </node>
+      <node concept="2mG0Ck" id="2bPoZA73g8y" role="2mG0Ct">
+        <property role="TrG5h" value="juridisch ouderschap" />
+        <property role="16Ztxt" value="true" />
+        <property role="u$DAK" value="true" />
+        <ref role="1fE_qF" node="2bPoZA732nM" resolve="ouderschap" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="7irrg2HdEd6" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="2bPoZA735Du" role="2bv6Cn">
+      <property role="TrG5h" value="persoon is biologische ouder" />
+      <node concept="2mG0Ck" id="2bPoZA735Dv" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="biologisch ouder" />
+        <property role="2mCGrO" value="heeft " />
+        <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
+      </node>
+      <node concept="2mG0Ck" id="2bPoZA735Dw" role="2mG0Ct">
+        <property role="TrG5h" value="ouderschap" />
+        <property role="16Ztxt" value="true" />
+        <property role="u$DAK" value="true" />
+        <ref role="1fE_qF" node="2bPoZA732nM" resolve="ouderschap" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="2bPoZA73gNF" role="2bv6Cn" />
+    <node concept="2mG0Cb" id="2bPoZA73gNH" role="2bv6Cn">
+      <property role="TrG5h" value="persoon is juridische ouder" />
+      <node concept="2mG0Ck" id="2bPoZA73gNI" role="2mG0Ct">
+        <property role="u$DAK" value="true" />
+        <property role="TrG5h" value="juridisch ouder" />
+        <property role="2mCGrO" value="heeft " />
+        <ref role="1fE_qF" node="6K9NNTNmbS$" resolve="persoon" />
+      </node>
+      <node concept="2mG0Ck" id="2bPoZA73gNJ" role="2mG0Ct">
+        <property role="TrG5h" value="juridisch ouderschap" />
+        <property role="16Ztxt" value="true" />
+        <property role="u$DAK" value="true" />
+        <ref role="1fE_qF" node="2bPoZA732nM" resolve="ouderschap" />
+      </node>
+    </node>
+    <node concept="1uxNW$" id="2bPoZA73gNG" role="2bv6Cn" />
+    <node concept="1uxNW$" id="2bPoZA732Hp" role="2bv6Cn" />
+    <node concept="1uxNW$" id="2bPoZA736Fq" role="2bv6Cn" />
   </node>
 </model>
 
